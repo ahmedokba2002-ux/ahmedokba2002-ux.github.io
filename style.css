@@ -111,6 +111,7 @@ h1 em{font-style:normal;color:var(--amber)}
 .p-media--pairtop > .vslot{min-height:0}
 .p-media--pairtop .vslot-hit{min-height:104px;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;justify-items:center;gap:.9rem}
 .p-media--pairtop .vslot-txt{text-align:left}
+.p-media--pairtop .vslot-poster{display:none}
 .p-media > .media,.p-media > .vslot{max-height:250px}
 .p-media > .vslot{max-height:none}
 .p-media > .media .shot{object-fit:contain;object-position:50% 50%}
