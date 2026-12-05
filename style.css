@@ -107,7 +107,8 @@ h1 em{font-style:normal;color:var(--amber)}
 .p-work{display:grid;gap:.7rem;min-width:0}
 .p-work--pair{grid-template-columns:1fr 1fr}
 .p-media > .media,.p-media > .vslot{max-height:250px}
-.p-media > .media .shot{object-fit:cover;object-position:50% 45%}
+.p-media > .media.has-shot{max-height:340px}
+.p-media > .media .shot{object-fit:contain;object-position:50% 45%}
 
 /* media figures */
 .media{position:relative;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--panel2)}
