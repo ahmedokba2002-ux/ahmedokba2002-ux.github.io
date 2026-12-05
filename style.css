@@ -143,7 +143,7 @@ h1 em{font-style:normal;color:var(--amber)}
 .vslot-txt{text-align:center}
 .vslot-txt b{display:block;font-size:.84rem;font-weight:600}
 .vslot-note{display:block;margin-top:.15rem;font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-.vslot-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .3s}
+.vslot-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .3s}
 .vslot.has-poster .vslot-poster{opacity:.28}
 .vslot.has-poster .vslot-hit{position:relative;z-index:2}
 .vslot.is-pending{border-style:dashed;border-color:rgba(255,255,255,.10)}
