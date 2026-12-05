@@ -21,6 +21,7 @@ p{margin:0}
 ul,ol{margin:0;padding:0;list-style:none}
 code{font-family:var(--mono)}
 .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+section[id]{scroll-margin-top:76px}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:1rem;top:1rem;z-index:99;background:var(--amber);color:#111;padding:.6rem 1rem;border-radius:8px}
 
