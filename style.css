@@ -105,11 +105,19 @@ h1 em{font-style:normal;color:var(--amber)}
 .p-media{display:grid;grid-template-columns:1.55fr 1fr;gap:.9rem;padding:0 1.4rem 1.4rem;align-items:stretch}
 .p-media--solo{grid-template-columns:1fr}
 .p-work{display:grid;gap:.7rem;min-width:0}
+.p-media .media{align-self:start}
 .p-work--pair{grid-template-columns:1fr 1fr}
+.p-media--pairtop{grid-template-columns:1fr}
+.p-media--pairtop > .vslot{min-height:0}
+.p-media--pairtop .vslot-hit{min-height:104px;grid-auto-flow:column;grid-auto-columns:max-content;align-items:center;justify-items:center;gap:.9rem}
+.p-media--pairtop .vslot-txt{text-align:left}
 .p-media > .media,.p-media > .vslot{max-height:250px}
 .p-media > .vslot{max-height:none}
-.p-media > .media.has-shot{max-height:340px}
-.p-media > .media .shot{object-fit:contain;object-position:50% 45%}
+.p-media > .media .shot{object-fit:contain;object-position:50% 50%}
+/* a filled image panel shows the whole image at its own aspect ratio, never cropped */
+.p-media > .media.has-shot{max-height:none}
+.media.has-shot{aspect-ratio:auto!important;padding:3px;background:#171C23;border-color:rgba(255,255,255,.20);max-height:none}
+.media.has-shot .shot{width:100%;height:auto;position:static;display:block;border-radius:calc(var(--r-md) - 4px);object-fit:contain}
 
 /* media figures */
 .media{position:relative;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:var(--panel2)}
