@@ -107,6 +107,7 @@ h1 em{font-style:normal;color:var(--amber)}
 .p-work{display:grid;gap:.7rem;min-width:0}
 .p-work--pair{grid-template-columns:1fr 1fr}
 .p-media > .media,.p-media > .vslot{max-height:250px}
+.p-media > .vslot{max-height:none}
 .p-media > .media.has-shot{max-height:340px}
 .p-media > .media .shot{object-fit:contain;object-position:50% 45%}
 
