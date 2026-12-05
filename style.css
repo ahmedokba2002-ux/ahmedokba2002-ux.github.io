@@ -265,3 +265,30 @@ body.viewer-open{overflow:hidden}
   .js .reveal{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
+
+/* ---------- DAX measures page ---------- */
+.dax-title{font-size:clamp(1.5rem,3.4vw,2.2rem);max-width:22ch}
+.dax-back{margin-top:1rem}
+.dax-back a{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.dax-back a:hover{color:var(--amber)}
+.dax-group{margin-top:2.6rem}
+.dax-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;padding-bottom:.55rem;border-bottom:1px solid var(--line2)}
+.dax-group-head h2{font-family:var(--mono);font-size:.92rem;letter-spacing:0;color:var(--text);overflow-wrap:anywhere}
+.dax-count{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);white-space:nowrap}
+.dax-list{display:grid;gap:.7rem;margin-top:1rem}
+.dax-m{border:1px solid var(--line);border-radius:var(--r-md);background:var(--panel);overflow:hidden}
+.dax-m-head{display:flex;align-items:center;justify-content:space-between;gap:.9rem;padding:.55rem .75rem;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02)}
+.dax-name{font-family:var(--mono);font-size:.8rem;color:var(--text);overflow-wrap:anywhere}
+.dax-copy{flex:none;font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:transparent;border:1px solid var(--line2);border-radius:8px;padding:.3rem .6rem;cursor:pointer;transition:color .2s,border-color .2s}
+.dax-copy:hover,.dax-copy.is-done{color:var(--amber);border-color:var(--amber-line)}
+.dax-code{margin:0;padding:.85rem 1rem;overflow-x:auto}
+.dax-code code{display:block;font-family:var(--mono);font-size:.76rem;line-height:1.7;color:var(--muted);white-space:pre-wrap;overflow-wrap:anywhere}
+.tag--link:hover{color:var(--amber);border-color:var(--amber-line)}
+@media (max-width:760px){
+  .dax-code{padding:.7rem .8rem}
+  .dax-code code{font-size:.7rem;line-height:1.65}
+}
+/* touch widths have no Esc key: the X button is the way out of the viewer */
+@media (hover:none){
+  #viewerHint{display:none}
+}

@@ -198,6 +198,32 @@
     });
   });
 
+  /* DAX copy buttons */
+  [].slice.call(document.querySelectorAll('.dax-copy')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var box = btn.closest('.dax-m');
+      var code = box ? box.querySelector('code') : null;
+      if (!code) return;
+      var text = code.textContent;
+      function done() {
+        btn.textContent = 'Copied';
+        btn.classList.add('is-done');
+        setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('is-done'); }, 1600);
+      }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed'; ta.style.top = '0'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta); done();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else { fallback(); }
+    });
+  });
+
   /* ---------- certificate rail ---------- */
   [].slice.call(document.querySelectorAll('.rail-btn')).forEach(function (btn) {
     var rail = document.getElementById(btn.getAttribute('data-rail'));
