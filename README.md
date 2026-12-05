@@ -16,8 +16,8 @@ Live: https://ahmedokba2002-ux.github.io
 Upload a PNG to the top level of this repository with one of these exact names:
 
 - `adidas-sales-dashboard.png`
-- `salla-call-center-dashboard.png`
-- `superstore-analysis.png`
+- `salla-overview-poster.jpg`
+- `superstore-sales-overview-poster.jpg`
 
 Each one replaces its "Power BI report" placeholder. 16:10 works best.
 No HTML change needed.
@@ -30,7 +30,7 @@ Upload an MP4 to the top level of this repository with one of these exact names:
 - `sql-case-studies.mp4`
 - `adidas-sales-dashboard.mp4`
 - `salla-call-center-dashboard.mp4`
-- `superstore-analysis.mp4`
+- `superstore-walkthrough.mp4`
 
 A "Watch walkthrough" button appears on that card automatically. A card with
 no video file simply shows no button.
