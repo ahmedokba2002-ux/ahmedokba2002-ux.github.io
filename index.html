@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ahmed Okba — Data Analytics &amp; BI Developer</title>
-<meta name="description" content="Ahmed Okba, data analyst and BI developer in Alexandria, Egypt. SQL Server, Python and Power BI: case studies in session-level conversion analysis, database access control and sales reporting.">
+<meta name="description" content="Ahmed Okba, data analyst and BI developer in Alexandria, Egypt. SQL Server, Python and Power BI: conversion analysis, database access control, sales and call-centre reporting.">
 <meta name="author" content="Ahmed Mohamed Abdullatif">
 <meta name="theme-color" content="#08090C">
 <link rel="canonical" href="https://ahmedokba2002-ux.github.io/">
@@ -49,16 +49,13 @@
     </a>
     <nav class="nav" id="nav" aria-label="Sections">
       <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
       <a href="#certificates">Certificates</a>
+      <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="head-actions">
       <a class="btn btn--small" href="mailto:ahmedaqba2015@gmail.com">Email me</a>
-      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span></span>
-      </button>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Open menu"><span></span></button>
     </div>
   </div>
 </header>
@@ -86,9 +83,7 @@
           </p>
         </div>
         <figure class="portrait">
-          <div class="portrait-frame">
-            <img src="portrait.jpg" width="460" height="460" alt="Ahmed Okba" fetchpriority="high">
-          </div>
+          <div class="portrait-frame"><img src="portrait.jpg" width="460" height="460" alt="Ahmed Okba" fetchpriority="high"></div>
           <figcaption class="portrait-tag"><i class="dot"></i>Ahmed Mohamed Abdullatif</figcaption>
         </figure>
       </div>
@@ -98,26 +93,10 @@
   <section class="kpis" aria-label="Numbers from the work below">
     <div class="wrap">
       <div class="kpi-grid">
-        <div class="kpi">
-          <p class="kpi-num" data-count="12330" data-format="comma">12,330</p>
-          <p class="kpi-label">Sessions analysed</p>
-          <p class="kpi-src">E-commerce study</p>
-        </div>
-        <div class="kpi">
-          <p class="kpi-num" data-count="15.5" data-decimals="1" data-suffix="%">15.5%</p>
-          <p class="kpi-label">Sessions that converted</p>
-          <p class="kpi-src">Same dataset</p>
-        </div>
-        <div class="kpi">
-          <p class="kpi-num" data-count="9648" data-format="comma">9,648</p>
-          <p class="kpi-label">Sales records modelled</p>
-          <p class="kpi-src">Adidas report</p>
-        </div>
-        <div class="kpi">
-          <p class="kpi-num" data-count="267" data-format="comma">267</p>
-          <p class="kpi-label">Daily call-centre records</p>
-          <p class="kpi-src">Salla report</p>
-        </div>
+        <div class="kpi"><p class="kpi-num" data-count="12330" data-format="comma">12,330</p><p class="kpi-label">Sessions analysed</p><p class="kpi-src">E-commerce study</p></div>
+        <div class="kpi"><p class="kpi-num" data-count="15.5" data-decimals="1" data-suffix="%">15.5%</p><p class="kpi-label">Sessions that converted</p><p class="kpi-src">Same dataset</p></div>
+        <div class="kpi"><p class="kpi-num" data-count="9648" data-format="comma">9,648</p><p class="kpi-label">Sales records modelled</p><p class="kpi-src">Adidas report</p></div>
+        <div class="kpi"><p class="kpi-num" data-count="267" data-format="comma">267</p><p class="kpi-label">Daily call-centre records</p><p class="kpi-src">Salla report</p></div>
       </div>
     </div>
   </section>
@@ -127,67 +106,66 @@
       <header class="sec-head reveal">
         <p class="eyebrow"><b>01</b> <i></i> Selected work</p>
         <h2>Five projects, five different questions</h2>
-        <p class="sec-lead">Each one starts with a question worth answering and ends with something a team can read: a notebook, a set of scripts, a report. Everything here is mine, and every repository is public.</p>
+        <p class="sec-lead">Each container holds one project: the question, the numbers, the work itself and its walkthrough. Every repository is public.</p>
       </header>
 
       <div class="proj-stack">
 
-        <article class="project project--feature reveal">
-          <div class="proj-body">
-            <div class="proj-top">
-              <span class="proj-tag">Python</span>
-              <span class="proj-tag proj-tag--plain">pandas</span>
-              <span class="proj-tag proj-tag--plain">EDA</span>
+        <article class="project reveal">
+          <div class="p-head">
+            <div class="p-main">
+              <div class="p-tags"><span class="tag">Python</span><span class="tag tag--plain">pandas</span><span class="tag tag--plain">EDA</span></div>
+              <h3 class="p-title"><a href="https://github.com/ahmedokba2002-ux/ecommerce-conversion-analysis" target="_blank" rel="noopener">E-commerce conversion analysis</a></h3>
+              <p class="p-desc">What separates a session that buys from one that does not? <strong>12,330 sessions</strong>, audited and cleaned, then read by month, visitor type, page depth and behaviour segment.</p>
             </div>
-            <h3><a href="https://github.com/ahmedokba2002-ux/ecommerce-conversion-analysis" target="_blank" rel="noopener">E-commerce conversion analysis</a></h3>
-            <p class="proj-desc">What separates a session that buys from one that does not? <strong>12,330 sessions</strong> from the UCI Online Shoppers Purchasing Intention dataset, audited and cleaned, then described by month, visitor type, product-page depth and a four-segment view built on the two strongest signals.</p>
-            <div class="stats">
-              <div class="stat"><b>15.5%</b><span>Conversion rate</span></div>
-              <div class="stat"><b>4.6% &rarr; 24.7%</b><span>Depth quintiles</span></div>
-              <div class="stat"><b>65.2%</b><span>Purchases from one segment</span></div>
-            </div>
-            <div class="actions">
+            <div class="p-side">
+              <div class="chips">
+                <div class="chip"><b>15.5%</b><span>Conversion</span></div>
+                <div class="chip"><b>4.6&rarr;24.7%</b><span>Depth</span></div>
+                <div class="chip"><b>65.2%</b><span>One segment</span></div>
+              </div>
               <a class="btn btn--quiet" href="https://github.com/ahmedokba2002-ux/ecommerce-conversion-analysis" target="_blank" rel="noopener">View on GitHub</a>
-              <button class="video-btn video-btn--inline" type="button" hidden data-video="ecommerce-conversion-analysis.mp4" data-poster="conversion-by-month.png" data-caption="E-commerce conversion analysis &mdash; walkthrough">
-                <span class="tri" aria-hidden="true"></span> Watch walkthrough
-              </button>
             </div>
           </div>
-          <div class="proj-media">
-            <div class="media-pair">
+          <div class="p-media">
+            <div class="p-work p-work--pair">
               <figure class="media media--paper" style="aspect-ratio:909/449" data-full="conversion-by-month.png" data-caption="Conversion rate by month &mdash; 12,330 sessions">
                 <div class="slot" aria-hidden="true"><div class="slot-bars"><span style="--h:14%"></span><span style="--h:40%"></span><span style="--h:43%"></span><span style="--h:40%"></span><span style="--h:60%"></span><span style="--h:69%"></span><span style="--h:76%"></span><span style="--h:82%"></span><span style="--h:100%"></span><span style="--h:50%"></span></div><div class="slot-rule"></div><p class="slot-label">Chart</p></div>
-                <img class="shot" src="conversion-by-month.png" alt="Bar chart: conversion rate by month, from 1.6% in February to 25.4% in November against an all-months rate of 15.5%" loading="lazy" decoding="async">
+                <img class="shot" src="conversion-by-month.png" alt="Bar chart: conversion rate by month, from 1.6% in February to 25.4% in November against an all-months rate of 15.5%">
               </figure>
               <figure class="media media--paper" style="aspect-ratio:1048/430" data-full="conversion-segments.png" data-caption="Conversion rate and share of purchases by segment">
                 <div class="slot" aria-hidden="true"><div class="slot-bars"><span style="--h:100%"></span><span style="--h:68%"></span><span style="--h:22%"></span><span style="--h:16%"></span></div><div class="slot-rule"></div><p class="slot-label">Chart</p></div>
-                <img class="shot" src="conversion-segments.png" alt="Bar chart: conversion rate and share of purchases across four behavioural segments" loading="lazy" decoding="async">
+                <img class="shot" src="conversion-segments.png" alt="Bar chart: conversion rate and share of purchases across four behavioural segments">
               </figure>
+            </div>
+            <div class="vslot is-pending" data-video="ecommerce-conversion-analysis.mp4" data-poster="conversion-by-month.png" data-caption="E-commerce conversion analysis &mdash; walkthrough">
+              <button class="vslot-hit" type="button" aria-disabled="true" aria-label="Watch the e-commerce conversion analysis walkthrough">
+                <span class="vslot-ico" aria-hidden="true"><span class="tri"></span></span>
+                <span class="vslot-txt"><b>Watch walkthrough</b><span class="vslot-note">Video to come</span></span>
+              </button>
             </div>
           </div>
         </article>
 
-        <article class="project project--split reveal">
-          <div class="proj-body">
-            <div class="proj-top">
-              <span class="proj-tag">SQL Server</span>
-              <span class="proj-tag proj-tag--plain">T-SQL</span>
+        <article class="project reveal">
+          <div class="p-head">
+            <div class="p-main">
+              <div class="p-tags"><span class="tag">SQL Server</span><span class="tag tag--plain">T-SQL</span></div>
+              <h3 class="p-title"><a href="https://github.com/ahmedokba2002-ux/SQL" target="_blank" rel="noopener">SQL case studies: schema, access control, transactions</a></h3>
+              <p class="p-desc">The SQL an analyst actually touches: designing a schema and changing it safely, deciding who may read or change what, and grouping changes into transactions.</p>
             </div>
-            <h3><a href="https://github.com/ahmedokba2002-ux/SQL" target="_blank" rel="noopener">SQL case studies: schema, access control, transactions</a></h3>
-            <p class="proj-desc">Two exercises that cover the SQL an analyst actually touches: designing a schema and changing it safely, then deciding who may read or change what, and grouping changes into transactions.</p>
-            <ul class="proj-sub">
-              <li><span class="n">01</span><span><strong>Smart Home</strong> &mdash; database and schema creation with explicit data files, a products table, <code>ALTER TABLE</code>, <code>sp_rename</code>, then <code>INSERT</code>, targeted <code>UPDATE</code> and <code>DELETE</code>.</span></li>
-              <li><span class="n">02</span><span><strong>TechMart</strong> &mdash; logins and users, column-level <code>GRANT</code> and <code>REVOKE</code>, a committed stock-and-order transaction, a rolled-back delete, and a <code>SAVE TRANSACTION</code> savepoint.</span></li>
-            </ul>
-            <div class="actions">
+            <div class="p-side">
+              <div class="chips">
+                <div class="chip"><b>2</b><span>Case studies</span></div>
+                <div class="chip"><b>DCL</b><span>Grants</span></div>
+                <div class="chip"><b>TCL</b><span>Rollback</span></div>
+              </div>
               <a class="btn btn--quiet" href="https://github.com/ahmedokba2002-ux/SQL" target="_blank" rel="noopener">View on GitHub</a>
-              <button class="video-btn video-btn--inline" type="button" hidden data-video="sql-case-studies.mp4" data-caption="SQL case studies &mdash; walkthrough">
-                <span class="tri" aria-hidden="true"></span> Watch walkthrough
-              </button>
             </div>
           </div>
-          <div class="code" aria-label="Excerpt from 02_techmart_dcl_tcl.sql">
-            <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span> 02_techmart_dcl_tcl.sql</div>
+          <div class="p-media">
+            <div class="code" aria-label="Excerpt from 02_techmart_dcl_tcl.sql">
+              <div class="code-bar"><span class="dots"><i></i><i></i><i></i></span> 02_techmart_dcl_tcl.sql</div>
 <pre><code><span class="cm">-- The clerk reads products and may change stock only</span>
 <span class="kw">GRANT</span> SELECT <span class="kw">ON</span> TechMart_products <span class="kw">TO</span> clerk_jimmy;
 <span class="kw">GRANT</span> UPDATE (stock_quantity) <span class="kw">ON</span> TechMart_products <span class="kw">TO</span> clerk_jimmy;
@@ -203,97 +181,152 @@
 <span class="kw">UPDATE</span> TechMart_products <span class="kw">SET</span> stock_quantity = stock_quantity - 1
 <span class="kw">WHERE</span> product_id = 3;
 <span class="kw">COMMIT TRANSACTION</span>;</code></pre>
-          </div>
-        </article>
-
-        <article class="project project--row reveal">
-          <div class="proj-body">
-            <div class="proj-top">
-              <span class="proj-tag">Power BI</span>
-              <span class="proj-tag proj-tag--plain">DAX</span>
-              <span class="proj-tag proj-tag--plain">Power Query</span>
             </div>
-            <h3>Adidas sales dashboard</h3>
-            <p class="proj-desc">A retail sales report over <strong>9,648 sales records</strong>, built to show volume, revenue and profit side by side rather than as three separate numbers nobody reconciles.</p>
-            <div class="stats">
-              <div class="stat"><b>2.48M</b><span>Units sold</span></div>
-              <div class="stat"><b>89.99M</b><span>Sales value</span></div>
-              <div class="stat"><b>33.21M</b><span>Operating profit</span></div>
-            </div>
-            <div class="actions">
-              <button class="video-btn video-btn--inline" type="button" hidden data-video="adidas-sales-dashboard.mp4" data-poster="adidas-sales-dashboard.png" data-caption="Adidas sales dashboard &mdash; walkthrough">
-                <span class="tri" aria-hidden="true"></span> Watch walkthrough
+            <div class="vslot is-pending" data-video="sql-case-studies.mp4" data-caption="SQL case studies &mdash; walkthrough">
+              <button class="vslot-hit" type="button" aria-disabled="true" aria-label="Watch the SQL case studies walkthrough">
+                <span class="vslot-ico" aria-hidden="true"><span class="tri"></span></span>
+                <span class="vslot-txt"><b>Watch walkthrough</b><span class="vslot-note">Video to come</span></span>
               </button>
             </div>
           </div>
-          <figure class="media">
-            <div class="slot" aria-hidden="true">
-              <div class="slot-bars"><span style="--h:34%"></span><span style="--h:58%"></span><span style="--h:44%"></span><span style="--h:76%"></span><span style="--h:62%"></span><span style="--h:92%"></span></div>
-              <div class="slot-rule"></div>
-              <p class="slot-label">Power BI report</p>
-            </div>
-            <img class="shot" src="adidas-sales-dashboard.png" alt="Adidas sales dashboard in Power BI" loading="lazy" decoding="async">
-          </figure>
         </article>
 
-        <article class="project project--row reveal">
-          <div class="proj-body">
-            <div class="proj-top">
-              <span class="proj-tag">Power BI</span>
-              <span class="proj-tag proj-tag--plain">KPI reporting</span>
+        <article class="project reveal">
+          <div class="p-head">
+            <div class="p-main">
+              <div class="p-tags"><span class="tag">Power BI</span><span class="tag tag--plain">DAX</span><span class="tag tag--plain">Power Query</span></div>
+              <h3 class="p-title">Adidas sales dashboard</h3>
+              <p class="p-desc">A retail sales report over <strong>9,648 sales records</strong>, built to show volume, revenue and profit side by side instead of as three numbers nobody reconciles.</p>
             </div>
-            <h3>Salla call-centre dashboard</h3>
-            <p class="proj-desc">Handling performance for a support operation: <strong>267 daily records</strong> across 3 projects and 16 agents, measured against the service threshold rather than in isolation.</p>
-            <div class="stats">
-              <div class="stat"><b>98.68%</b><span>Handling achievement</span></div>
-              <div class="stat"><b>92.28%</b><span>Threshold achievement</span></div>
-              <div class="stat"><b>16</b><span>Agents covered</span></div>
+            <div class="p-side">
+              <div class="chips">
+                <div class="chip"><b>2.48M</b><span>Units</span></div>
+                <div class="chip"><b>89.99M</b><span>Sales</span></div>
+                <div class="chip"><b>33.21M</b><span>Profit</span></div>
+              </div>
             </div>
-            <div class="actions">
-              <button class="video-btn video-btn--inline" type="button" hidden data-video="salla-call-center-dashboard.mp4" data-poster="salla-call-center-dashboard.png" data-caption="Salla call-centre dashboard &mdash; walkthrough">
-                <span class="tri" aria-hidden="true"></span> Watch walkthrough
+          </div>
+          <div class="p-media">
+            <figure class="media" style="aspect-ratio:16/10">
+              <div class="slot" aria-hidden="true"><div class="slot-bars"><span style="--h:34%"></span><span style="--h:58%"></span><span style="--h:44%"></span><span style="--h:76%"></span><span style="--h:62%"></span><span style="--h:92%"></span></div><div class="slot-rule"></div><p class="slot-label">Power BI report</p></div>
+              <img class="shot" src="adidas-sales-dashboard.png" alt="Adidas sales dashboard in Power BI">
+            </figure>
+            <div class="vslot is-pending" data-video="adidas-sales-dashboard.mp4" data-poster="adidas-sales-dashboard.png" data-caption="Adidas sales dashboard &mdash; walkthrough">
+              <button class="vslot-hit" type="button" aria-disabled="true" aria-label="Watch the Adidas sales dashboard walkthrough">
+                <span class="vslot-ico" aria-hidden="true"><span class="tri"></span></span>
+                <span class="vslot-txt"><b>Watch walkthrough</b><span class="vslot-note">Video to come</span></span>
               </button>
             </div>
           </div>
-          <figure class="media">
-            <div class="slot" aria-hidden="true">
-              <div class="slot-bars"><span style="--h:70%"></span><span style="--h:52%"></span><span style="--h:84%"></span><span style="--h:60%"></span><span style="--h:94%"></span><span style="--h:72%"></span></div>
-              <div class="slot-rule"></div>
-              <p class="slot-label">Power BI report</p>
-            </div>
-            <img class="shot" src="salla-call-center-dashboard.png" alt="Salla call-centre dashboard in Power BI" loading="lazy" decoding="async">
-          </figure>
         </article>
 
-        <article class="project project--row reveal">
-          <div class="proj-body">
-            <div class="proj-top">
-              <span class="proj-tag">Power BI</span>
-              <span class="proj-tag proj-tag--plain">Profitability</span>
+        <article class="project reveal">
+          <div class="p-head">
+            <div class="p-main">
+              <div class="p-tags"><span class="tag">Power BI</span><span class="tag tag--plain">KPI reporting</span></div>
+              <h3 class="p-title">Salla call-centre dashboard</h3>
+              <p class="p-desc">Handling performance for a support operation: <strong>267 daily records</strong> across 3 projects and 16 agents, measured against the service threshold rather than in isolation.</p>
             </div>
-            <h3>Superstore analysis</h3>
-            <p class="proj-desc">A margin-first read of the Superstore dataset: <strong>9,994 records</strong>, of which <strong>1,871 lost money</strong>. The point of the report is the gap between those two numbers, not the total.</p>
-            <div class="stats">
-              <div class="stat"><b>9,994</b><span>Records</span></div>
-              <div class="stat"><b>1,871</b><span>Loss-making</span></div>
-              <div class="stat"><b>12.47%</b><span>Overall margin</span></div>
+            <div class="p-side">
+              <div class="chips">
+                <div class="chip"><b>98.68%</b><span>Handling</span></div>
+                <div class="chip"><b>92.28%</b><span>Threshold</span></div>
+                <div class="chip"><b>16</b><span>Agents</span></div>
+              </div>
             </div>
-            <div class="actions">
-              <button class="video-btn video-btn--inline" type="button" hidden data-video="superstore-analysis.mp4" data-poster="superstore-analysis.png" data-caption="Superstore analysis &mdash; walkthrough">
-                <span class="tri" aria-hidden="true"></span> Watch walkthrough
+          </div>
+          <div class="p-media">
+            <figure class="media" style="aspect-ratio:16/10">
+              <div class="slot" aria-hidden="true"><div class="slot-bars"><span style="--h:70%"></span><span style="--h:52%"></span><span style="--h:84%"></span><span style="--h:60%"></span><span style="--h:94%"></span><span style="--h:72%"></span></div><div class="slot-rule"></div><p class="slot-label">Power BI report</p></div>
+              <img class="shot" src="salla-call-center-dashboard.png" alt="Salla call-centre dashboard in Power BI">
+            </figure>
+            <div class="vslot is-pending" data-video="salla-call-center-dashboard.mp4" data-poster="salla-call-center-dashboard.png" data-caption="Salla call-centre dashboard &mdash; walkthrough">
+              <button class="vslot-hit" type="button" aria-disabled="true" aria-label="Watch the Salla call-centre dashboard walkthrough">
+                <span class="vslot-ico" aria-hidden="true"><span class="tri"></span></span>
+                <span class="vslot-txt"><b>Watch walkthrough</b><span class="vslot-note">Video to come</span></span>
               </button>
             </div>
           </div>
-          <figure class="media">
-            <div class="slot" aria-hidden="true">
-              <div class="slot-bars"><span style="--h:88%"></span><span style="--h:66%"></span><span style="--h:48%"></span><span style="--h:30%"></span><span style="--h:54%"></span><span style="--h:40%"></span></div>
-              <div class="slot-rule"></div>
-              <p class="slot-label">Power BI report</p>
-            </div>
-            <img class="shot" src="superstore-analysis.png" alt="Superstore profitability dashboard in Power BI" loading="lazy" decoding="async">
-          </figure>
         </article>
 
+        <article class="project reveal">
+          <div class="p-head">
+            <div class="p-main">
+              <div class="p-tags"><span class="tag">Power BI</span><span class="tag tag--plain">Profitability</span></div>
+              <h3 class="p-title">Superstore analysis</h3>
+              <p class="p-desc">A margin-first read of the Superstore dataset: <strong>9,994 records</strong>, of which <strong>1,871 lost money</strong>. The point of the report is the gap between those two numbers.</p>
+            </div>
+            <div class="p-side">
+              <div class="chips">
+                <div class="chip"><b>9,994</b><span>Records</span></div>
+                <div class="chip"><b>1,871</b><span>Loss-making</span></div>
+                <div class="chip"><b>12.47%</b><span>Margin</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="p-media">
+            <figure class="media" style="aspect-ratio:16/10">
+              <div class="slot" aria-hidden="true"><div class="slot-bars"><span style="--h:88%"></span><span style="--h:66%"></span><span style="--h:48%"></span><span style="--h:30%"></span><span style="--h:54%"></span><span style="--h:40%"></span></div><div class="slot-rule"></div><p class="slot-label">Power BI report</p></div>
+              <img class="shot" src="superstore-analysis.png" alt="Superstore profitability dashboard in Power BI">
+            </figure>
+            <div class="vslot is-pending" data-video="superstore-analysis.mp4" data-poster="superstore-analysis.png" data-caption="Superstore analysis &mdash; walkthrough">
+              <button class="vslot-hit" type="button" aria-disabled="true" aria-label="Watch the Superstore analysis walkthrough">
+                <span class="vslot-ico" aria-hidden="true"><span class="tri"></span></span>
+                <span class="vslot-txt"><b>Watch walkthrough</b><span class="vslot-note">Video to come</span></span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="certificates">
+    <div class="wrap">
+      <div class="rail-head">
+        <header class="sec-head reveal" style="margin-bottom:0">
+          <p class="eyebrow"><b>02</b> <i></i> Certificates</p>
+          <h2>Five workshops from the counselling centre</h2>
+          <p class="sec-lead">Completed during my psychology degree at Alexandria University. Not data certificates &mdash; the other half of how I was trained to ask questions. Tap any card to read it.</p>
+        </header>
+        <div class="rail-nav">
+          <button class="rail-btn" type="button" data-rail="certRail" data-dir="-1" aria-label="Previous certificates">&larr;</button>
+          <button class="rail-btn" type="button" data-rail="certRail" data-dir="1" aria-label="Next certificates">&rarr;</button>
+        </div>
+      </div>
+
+      <div class="rail" id="certRail" tabindex="0" aria-label="Certificates, scroll sideways">
+        <article class="cert">
+          <button class="cert-btn" type="button" data-img="cert-cbt-anxiety-ocd.jpg" data-caption="CBT for anxiety and OCD &mdash; 19 March 2024" aria-label="Open certificate: CBT for anxiety and OCD">
+            <img src="cert-cbt-anxiety-ocd.jpg" alt="Certificate: cognitive behavioural therapy for anxiety and OCD, 19 March 2024">
+          </button>
+          <div class="cert-body"><h3>CBT for anxiety and OCD</h3><p class="cert-note">Cognitive behavioural therapy for anxiety and obsessive-compulsive disorders.</p><p class="cert-date">19 March 2024</p></div>
+        </article>
+        <article class="cert">
+          <button class="cert-btn" type="button" data-img="cert-act.jpg" data-caption="ACT: acceptance and commitment therapy &mdash; 26 March 2023" aria-label="Open certificate: acceptance and commitment therapy">
+            <img src="cert-act.jpg" alt="Certificate: acceptance and commitment therapy principles and techniques, 26 March 2023">
+          </button>
+          <div class="cert-body"><h3>Acceptance and commitment therapy</h3><p class="cert-note">Principles of ACT, with training in some of its techniques.</p><p class="cert-date">26 March 2023</p></div>
+        </article>
+        <article class="cert">
+          <button class="cert-btn" type="button" data-img="cert-behaviour-modification-children.jpg" data-caption="Behaviour modification skills for children &mdash; 30 October 2023" aria-label="Open certificate: behaviour modification skills for children">
+            <img src="cert-behaviour-modification-children.jpg" alt="Certificate: behaviour modification skills and techniques for children, 30 October 2023">
+          </button>
+          <div class="cert-body"><h3>Behaviour modification skills for children</h3><p class="cert-note">Techniques for observing and changing behaviour in children.</p><p class="cert-date">30 October 2023</p></div>
+        </article>
+        <article class="cert">
+          <button class="cert-btn" type="button" data-img="cert-pmtef.jpg" data-caption="PMTEF &mdash; 22 February 2024" aria-label="Open certificate: PMTEF therapy workshop">
+            <img src="cert-pmtef.jpg" alt="Certificate: PMTEF mental analytic therapy workshop, 22 February 2024">
+          </button>
+          <div class="cert-body"><h3>PMTEF workshop</h3><p class="cert-note">Mental analytic therapy through psychological freedom, for psychological disorders.</p><p class="cert-date">22 February 2024</p></div>
+        </article>
+        <article class="cert">
+          <button class="cert-btn" type="button" data-img="cert-symposium-marriage-motherhood.jpg" data-caption="Symposium on healthy marriage and conscious motherhood &mdash; 2 April 2024" aria-label="Open certificate: symposium on healthy marriage and conscious motherhood">
+            <img src="cert-symposium-marriage-motherhood.jpg" alt="Certificate of attendance: symposium towards a healthy successful marriage and conscious motherhood, 2 April 2024">
+          </button>
+          <div class="cert-body"><h3>Healthy marriage and conscious motherhood</h3><p class="cert-note">Awareness symposium run with the unit against violence against women.</p><p class="cert-date">2 April 2024</p></div>
+        </article>
       </div>
     </div>
   </section>
@@ -302,203 +335,44 @@
     <div class="wrap">
       <div class="about-grid">
         <div class="about-copy reveal">
-          <p class="eyebrow"><b>02</b> <i></i> About</p>
+          <p class="eyebrow"><b>03</b> <i></i> About</p>
           <h2>Most of what I know about data started on a shop floor</h2>
-          <p style="margin-top:1.1rem">For three years I supervised daily operations at Ice Volcano: watching sales move through the day, keeping stock counts honest, and pulling together the numbers managers asked for. That work taught me the question behind a report &mdash; which decision is this supposed to change?</p>
-          <p>My degree is in psychology, from the Faculty of Arts at Alexandria University. It sounds like a strange route into analytics, and it turned out to be a useful one: it is where I learned to design a question carefully and to distrust a tidy-looking result. I finished a <strong>Data Analysis and AI diploma at Mazen Analytics in 2026</strong>, and the work since has been SQL, Python and Power BI &mdash; schemas and access control in SQL Server, session-level analysis in pandas, and dashboards built so a non-technical team can read them in ten seconds.</p>
-
-          <ul class="principles">
-            <li><span class="idx">01</span><span><b>Clean before you analyse.</b> Audit the shape, the gaps and the duplicates first, and write down what you changed.</span></li>
-            <li><span class="idx">02</span><span><b>Describe before you model.</b> A well-chosen chart usually answers the question without a model attached.</span></li>
-            <li><span class="idx">03</span><span><b>Say what the data cannot tell you.</b> Correlation, one store, one year &mdash; the limit belongs in the report.</span></li>
-          </ul>
+          <p>For three years I supervised daily operations at Ice Volcano: watching sales move through the day, keeping stock counts honest, and pulling together the numbers managers asked for. That work taught me the question behind a report &mdash; which decision is this supposed to change?</p>
+          <p>My degree is in psychology, from the Faculty of Arts at Alexandria University. It turned out to be a useful route into analytics: it is where I learned to design a question carefully and to distrust a tidy-looking result. I finished a Data Analysis and AI diploma at Mazen Analytics in 2026, and the work since has been SQL, Python and Power BI.</p>
+          <div class="exp">
+            <article class="job"><p class="job-when">3 years</p><div><h3>Supervisor</h3><p class="org">Ice Volcano Company &middot; Alexandria</p></div></article>
+            <article class="job"><p class="job-when">Earlier</p><div><h3>Delivery representative</h3><p class="org">Talabat</p></div></article>
+          </div>
         </div>
 
-        <aside class="facts reveal" aria-label="At a glance">
-          <dl>
-            <div class="row"><dt>Based in</dt><dd>Alexandria, Egypt</dd></div>
-            <div class="row"><dt>Focus</dt><dd>Data analytics, BI development</dd></div>
-            <div class="row"><dt>Tools</dt><dd>SQL Server, Python, Power BI, Tableau</dd></div>
-            <div class="row"><dt>Diploma</dt><dd>Data Analysis &amp; AI, Mazen Analytics, 2026</dd></div>
-            <div class="row"><dt>Degree</dt><dd>BSc Psychology, Alexandria University, 2024</dd></div>
-            <div class="row"><dt>Languages</dt><dd>Arabic, English</dd></div>
+        <aside class="side-card reveal" aria-label="Skills and facts">
+          <h3>What I work with</h3>
+          <dl class="skill-rows">
+            <div class="skill-row"><dt>Analysis</dt><dd>Python, pandas, NumPy, data cleaning, EDA, Excel</dd></div>
+            <div class="skill-row"><dt>Databases</dt><dd>SQL Server, T-SQL (DDL/DML/DQL, DCL/TCL), data modelling, database security</dd></div>
+            <div class="skill-row"><dt>Reporting</dt><dd>Power BI, DAX, Power Query, Tableau, KPI dashboards</dd></div>
+            <div class="skill-row"><dt>Automation</dt><dd>n8n, recurring sales, inventory and operations reporting</dd></div>
+          </dl>
+          <h3 style="margin-top:1.4rem">At a glance</h3>
+          <dl class="facts">
+            <div class="fact"><dt>Based in</dt><dd>Alexandria, Egypt</dd></div>
+            <div class="fact"><dt>Diploma</dt><dd>Data Analysis &amp; AI, Mazen Analytics, 2026</dd></div>
+            <div class="fact"><dt>Degree</dt><dd>BSc Psychology, Alexandria University, 2024</dd></div>
+            <div class="fact"><dt>Languages</dt><dd>Arabic, English</dd></div>
           </dl>
         </aside>
       </div>
     </div>
   </section>
 
-  <section class="section" id="skills">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><b>03</b> <i></i> Skills</p>
-        <h2>What I work with</h2>
-        <p class="sec-lead">Grouped the way the work actually divides: getting the data, keeping it right, presenting it, and automating the parts that repeat.</p>
-      </header>
-
-      <div class="skill-grid">
-        <article class="skill-card reveal">
-          <span class="k">01 &mdash; Analysis</span>
-          <h3>Python &amp; analysis</h3>
-          <ul class="chips">
-            <li class="chip">Python</li><li class="chip">Pandas</li><li class="chip">NumPy</li>
-            <li class="chip">Data cleaning</li><li class="chip">EDA</li>
-            <li class="chip">Trend analysis</li><li class="chip">Variance analysis</li>
-            <li class="chip">Excel</li><li class="chip">Pivot tables</li>
-          </ul>
-        </article>
-        <article class="skill-card reveal">
-          <span class="k">02 &mdash; Databases</span>
-          <h3>SQL Server</h3>
-          <ul class="chips">
-            <li class="chip">SQL</li><li class="chip">DDL / DML / DQL</li>
-            <li class="chip">DCL / TCL</li><li class="chip">Data modelling</li>
-            <li class="chip">Database security</li><li class="chip">Data integrity</li>
-          </ul>
-        </article>
-        <article class="skill-card reveal">
-          <span class="k">03 &mdash; Reporting</span>
-          <h3>BI &amp; visualisation</h3>
-          <ul class="chips">
-            <li class="chip">Power BI</li><li class="chip">DAX</li><li class="chip">Power Query</li>
-            <li class="chip">Tableau</li><li class="chip">Dashboards</li>
-            <li class="chip">KPI reporting</li><li class="chip">Data visualisation</li>
-          </ul>
-        </article>
-        <article class="skill-card reveal">
-          <span class="k">04 &mdash; Operations</span>
-          <h3>Automation &amp; reporting</h3>
-          <ul class="chips">
-            <li class="chip">n8n</li><li class="chip">Workflow automation</li>
-            <li class="chip">Sales reporting</li><li class="chip">Inventory reporting</li>
-            <li class="chip">Operational reporting</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="experience">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><b>04</b> <i></i> Experience</p>
-        <h2>Where the operational side comes from</h2>
-      </header>
-
-      <div class="timeline">
-        <article class="job reveal">
-          <p class="job-when">3 years</p>
-          <h3>Supervisor</h3>
-          <p class="org">Ice Volcano Company &middot; Alexandria, Egypt</p>
-          <ul>
-            <li>Ran daily operations for the store, including opening, closing and staffing the floor.</li>
-            <li>Monitored sales and the KPIs attached to them, day by day and across the period.</li>
-            <li>Owned inventory counts and stock accuracy, which is where the reporting habit started.</li>
-          </ul>
-        </article>
-        <article class="job reveal">
-          <p class="job-when">Earlier</p>
-          <h3>Delivery representative</h3>
-          <p class="org">Talabat</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="certificates">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><b>05</b> <i></i> Certificates</p>
-        <h2>Five workshops from the counselling centre</h2>
-        <p class="sec-lead">Completed during my psychology degree at the Faculty of Arts, Alexandria University, through its Psychological Counseling Center. They are not data certificates; they are the other half of how I was trained to ask questions. Tap any card to read it.</p>
-      </header>
-
-      <div class="cert-grid">
-        <article class="cert reveal">
-          <button class="cert-btn" type="button" data-img="cert-cbt-anxiety-ocd.jpg" data-caption="CBT for anxiety and OCD &mdash; 19 March 2024" aria-label="Open certificate: CBT for anxiety and OCD">
-            <img src="cert-cbt-anxiety-ocd.jpg" alt="Certificate: cognitive behavioural therapy for anxiety and OCD, 19 March 2024" loading="lazy" decoding="async">
-          </button>
-          <div class="cert-body">
-            <h3>CBT for anxiety and OCD</h3>
-            <p class="cert-note">Workshop on cognitive behavioural therapy for anxiety and obsessive-compulsive disorders.</p>
-            <p class="cert-date">19 March 2024</p>
-          </div>
-        </article>
-
-        <article class="cert reveal">
-          <button class="cert-btn" type="button" data-img="cert-act.jpg" data-caption="ACT: acceptance and commitment therapy &mdash; 26 March 2023" aria-label="Open certificate: acceptance and commitment therapy">
-            <img src="cert-act.jpg" alt="Certificate: acceptance and commitment therapy principles and techniques, 26 March 2023" loading="lazy" decoding="async">
-          </button>
-          <div class="cert-body">
-            <h3>Acceptance and commitment therapy</h3>
-            <p class="cert-note">Principles of ACT, with training in some of its techniques.</p>
-            <p class="cert-date">26 March 2023</p>
-          </div>
-        </article>
-
-        <article class="cert reveal">
-          <button class="cert-btn" type="button" data-img="cert-behaviour-modification-children.jpg" data-caption="Behaviour modification skills for children &mdash; 30 October 2023" aria-label="Open certificate: behaviour modification skills for children">
-            <img src="cert-behaviour-modification-children.jpg" alt="Certificate: behaviour modification skills and techniques for children, 30 October 2023" loading="lazy" decoding="async">
-          </button>
-          <div class="cert-body">
-            <h3>Behaviour modification skills for children</h3>
-            <p class="cert-note">Techniques for observing and changing behaviour in children.</p>
-            <p class="cert-date">30 October 2023</p>
-          </div>
-        </article>
-
-        <article class="cert reveal">
-          <button class="cert-btn" type="button" data-img="cert-pmtef.jpg" data-caption="PMTEF &mdash; 22 February 2024" aria-label="Open certificate: PMTEF therapy workshop">
-            <img src="cert-pmtef.jpg" alt="Certificate: PMTEF mental analytic therapy workshop, 22 February 2024" loading="lazy" decoding="async">
-          </button>
-          <div class="cert-body">
-            <h3>PMTEF workshop</h3>
-            <p class="cert-note">Mental analytic therapy through psychological freedom, for psychological disorders.</p>
-            <p class="cert-date">22 February 2024</p>
-          </div>
-        </article>
-
-        <article class="cert reveal">
-          <button class="cert-btn" type="button" data-img="cert-symposium-marriage-motherhood.jpg" data-caption="Symposium on healthy marriage and conscious motherhood &mdash; 2 April 2024" aria-label="Open certificate: symposium on healthy marriage and conscious motherhood">
-            <img src="cert-symposium-marriage-motherhood.jpg" alt="Certificate of attendance: symposium towards a healthy successful marriage and conscious motherhood, 2 April 2024" loading="lazy" decoding="async">
-          </button>
-          <div class="cert-body">
-            <h3>Healthy marriage and conscious motherhood</h3>
-            <p class="cert-note">Awareness symposium run with the unit against violence against women.</p>
-            <p class="cert-date">2 April 2024</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="education">
-    <div class="wrap">
-      <header class="sec-head reveal">
-        <p class="eyebrow"><b>06</b> <i></i> Education</p>
-        <h2>Two degrees, one direction</h2>
-      </header>
-      <div class="edu-grid">
-        <article class="edu reveal">
-          <p class="when">2026</p>
-          <h3>Data Analysis and AI Diploma</h3>
-          <p>Mazen Analytics</p>
-        </article>
-        <article class="edu reveal">
-          <p class="when">2024</p>
-          <h3>Bachelor of Psychology</h3>
-          <p>Faculty of Arts, Alexandria University</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="contact">
+  <section class="section" id="contact" style="border-bottom:0">
     <div class="wrap">
       <div class="contact reveal">
-        <p class="eyebrow"><b>07</b> <i></i> Contact</p>
-        <h2>Have a dataset that needs a straight answer?</h2>
-        <p class="lead">I am in Alexandria and I answer email quickly. Send a short note about the question you are trying to answer and the data you have.</p>
+        <div>
+          <p class="eyebrow"><b>04</b> <i></i> Contact</p>
+          <h2>Have a dataset that needs a straight answer?</h2>
+          <p class="lead">I am in Alexandria and I answer email quickly. Send a short note about the question you are trying to answer and the data you have.</p>
+        </div>
         <div class="links">
           <a class="link-row" href="mailto:ahmedaqba2015@gmail.com">
             <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg>
