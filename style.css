@@ -293,3 +293,16 @@ body.viewer-open{overflow:hidden}
 @media (hover:none){
   #viewerHint{display:none}
 }
+
+/* ---------- Mazen Analytics certificate grid ---------- */
+.mcert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.mcert{border:1px solid var(--line);border-radius:var(--r-lg);background:var(--panel);overflow:hidden;display:flex;flex-direction:column}
+.mcert-btn{aspect-ratio:1.414/1;cursor:zoom-in}
+.mcert-btn img{object-fit:contain;object-position:50% 50%}
+.mcert-body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+.mcert-body h3{font-size:.98rem}
+.mcert-prog{margin-top:.2rem;font-size:.8rem;color:var(--muted)}
+.mcert-body .cert-date{font-size:.62rem;letter-spacing:.06em;overflow-wrap:anywhere}
+.mcert-pdf{margin-top:auto;padding-top:.7rem;font-size:.8rem;color:var(--amber);text-decoration:none;font-weight:600}
+.mcert-pdf:hover{text-decoration:underline}
+@media (max-width:700px){.mcert-grid{grid-template-columns:1fr}}
