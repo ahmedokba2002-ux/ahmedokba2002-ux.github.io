@@ -245,6 +245,14 @@ body.viewer-open{overflow:hidden}
   .chips{justify-content:flex-start}
 }
 @media (max-width:760px){
+  .hero{padding-top:1.4rem;padding-bottom:1.2rem}
+  .hero-grid{gap:1.2rem;display:flex;flex-direction:column;align-items:flex-start}
+  .portrait{order:-1;width:96px;max-width:96px;margin:0 0 .2rem}
+  .portrait-frame{border-radius:18px}
+  .portrait-tag{display:none}
+  .hero-lead{margin-top:.8rem;font-size:.94rem;line-height:1.55}
+  .hero-cta{margin-top:1rem}
+  .hero-meta{margin-top:1rem;gap:.75rem;font-size:.66rem}
   .nav{display:none}
   .nav.is-open{display:flex;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line);padding:.4rem 0}
   .nav.is-open a{padding:.85rem clamp(1rem,4vw,2rem);border-top:1px solid var(--line)}
