@@ -69,15 +69,16 @@
     var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
     var comma = el.getAttribute('data-format') === 'comma';
     var suffix = el.getAttribute('data-suffix') || '';
+    var prefix = el.getAttribute('data-prefix') || '';
     if (isNaN(target)) return;
-    if (reduce) { el.textContent = fmt(target, dec, comma) + suffix; return; }
+    if (reduce) { el.textContent = prefix + fmt(target, dec, comma) + suffix; return; }
     var dur = 1000, start = null;
     function step(ts) {
       if (start === null) start = ts;
       var p = Math.min((ts - start) / dur, 1);
-      el.textContent = fmt(target * (1 - Math.pow(1 - p, 3)), dec, comma) + suffix;
+      el.textContent = prefix + fmt(target * (1 - Math.pow(1 - p, 3)), dec, comma) + suffix;
       if (p < 1) requestAnimationFrame(step);
-      else el.textContent = fmt(target, dec, comma) + suffix;
+      else el.textContent = prefix + fmt(target, dec, comma) + suffix;
     }
     requestAnimationFrame(step);
   }
