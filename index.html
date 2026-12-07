@@ -73,7 +73,7 @@
           <p class="eyebrow"><b>Data analytics</b> <i></i> BI development</p>
           <h1>Ahmed <em>Okba</em></h1>
           <p class="hero-role">Data analyst and BI developer<span>·</span>Alexandria, Egypt</p>
-          <p class="hero-lead">I take operational data &mdash; sales, stock, call-centre logs &mdash; and turn it into reporting a team can act on. Three years running daily operations taught me what the numbers are supposed to mean. Now I build the queries and dashboards that show them.</p>
+          <p class="hero-lead">I work through sales, call-centre and e-commerce data and report what it means for the team acting on it. Each project below starts with a business question and ends with the answer it produced: which visitors to go after, where margin leaks, and how far a staffing forecast sits from reality.</p>
           <div class="hero-cta">
             <a class="btn btn--solid" href="mailto:ahmedaqba2015@gmail.com">Get in touch</a>
             <a class="btn" href="https://github.com/ahmedokba2002-ux" target="_blank" rel="noopener">GitHub</a>
@@ -94,13 +94,13 @@
     </div>
   </section>
 
-  <section class="kpis" aria-label="Numbers from the work below">
+  <section class="kpis" aria-label="Findings from the work below">
     <div class="wrap">
       <div class="kpi-grid">
-        <div class="kpi"><p class="kpi-num" data-count="12330" data-format="comma">12,330</p><p class="kpi-label">Sessions analysed</p><p class="kpi-src">E-commerce study</p></div>
-        <div class="kpi"><p class="kpi-num" data-count="15.5" data-decimals="1" data-suffix="%">15.5%</p><p class="kpi-label">Sessions that converted</p><p class="kpi-src">Same dataset</p></div>
-        <div class="kpi"><p class="kpi-num" data-count="9648" data-format="comma">9,648</p><p class="kpi-label">Sales records modelled</p><p class="kpi-src">Adidas report</p></div>
-        <div class="kpi"><p class="kpi-num" data-count="267" data-format="comma">267</p><p class="kpi-label">Daily call-centre records</p><p class="kpi-src">Salla report</p></div>
+        <div class="kpi"><p class="kpi-num" data-count="15.5" data-decimals="1" data-suffix="%">15.5%</p><p class="kpi-label">of sessions ended in a purchase</p><p class="kpi-src">1,908 of 12,330 &middot; E-commerce</p></div>
+        <div class="kpi"><p class="kpi-num" data-count="2" data-suffix="&times;">2&times;</p><p class="kpi-label">new visitors convert at twice the rate of returning ones</p><p class="kpi-src">24.9% vs 13.9% &middot; E-commerce</p></div>
+        <div class="kpi"><p class="kpi-num" data-prefix="$" data-count="33.21" data-decimals="2" data-suffix="M">$33.21M</p><p class="kpi-label">operating profit on $89.99M in sales</p><p class="kpi-src">Adidas &middot; 37% margin</p></div>
+        <div class="kpi"><p class="kpi-num" data-count="98.68" data-decimals="2" data-suffix="%">98.68%</p><p class="kpi-label">of calls handled, against a 92.28% target</p><p class="kpi-src">Salla call centre</p></div>
       </div>
     </div>
   </section>
@@ -109,8 +109,8 @@
     <div class="wrap">
       <header class="sec-head reveal">
         <p class="eyebrow"><b>01</b> <i></i> Selected work</p>
-        <h2>Five projects, five different questions</h2>
-        <p class="sec-lead">Each container holds one project: the question, the numbers, the work itself and its walkthrough. Every repository is public.</p>
+        <h2>Five questions, five answers</h2>
+        <p class="sec-lead">Every project starts with a question a team would actually ask, shows the working, and ends with what the answer means. The notebook and the SQL case studies are public on GitHub.</p>
       </header>
 
       <div class="proj-stack">
@@ -120,13 +120,14 @@
             <div class="p-main">
               <div class="p-tags"><span class="tag">Python</span><span class="tag tag--plain">pandas</span><span class="tag tag--plain">EDA</span></div>
               <h3 class="p-title"><a href="https://github.com/ahmedokba2002-ux/ecommerce-conversion-analysis" target="_blank" rel="noopener">E-commerce conversion analysis</a></h3>
-              <p class="p-desc">What separates a session that buys from one that does not? <strong>12,330 sessions</strong>, audited and cleaned, then read by month, visitor type, page depth and behaviour segment.</p>
+              <p class="p-desc">What separates a session that buys from one that does not? A year of public session data from an online store, read by month, visitor type, page depth and behaviour, then split into four segments a marketing team can act on.</p>
+              <p class="p-find">New visitors convert at almost twice the rate of returning ones (24.9% against 13.9%), and 22% of sessions carry 81% of all purchases. The funnel is not leaking at the end; it is barely filling at the start.</p>
             </div>
             <div class="p-side">
               <div class="chips">
                 <div class="chip"><b>15.5%</b><span>Conversion</span></div>
-                <div class="chip"><b>4.6&rarr;24.7%</b><span>Depth</span></div>
-                <div class="chip"><b>65.2%</b><span>One segment</span></div>
+                <div class="chip"><b>4.6&rarr;24.7%</b><span>By pages viewed</span></div>
+                <div class="chip"><b>65.2%</b><span>Top segment</span></div>
               </div>
               <a class="btn btn--quiet" href="https://github.com/ahmedokba2002-ux/ecommerce-conversion-analysis" target="_blank" rel="noopener">View on GitHub</a>
             </div>
@@ -200,14 +201,14 @@
             <div class="p-main">
               <div class="p-tags"><span class="tag">Power BI</span><span class="tag tag--plain">DAX</span><span class="tag tag--plain">Power Query</span><a class="tag tag--plain tag--link" href="dax.html">28 DAX measures</a></div>
               <h3 class="p-title">Adidas sales dashboard</h3>
-              <p class="p-desc">A retail sales report over <strong>9,648 sales records</strong>, built to show volume, revenue and profit side by side instead of as three numbers nobody reconciles.</p>
-              <p class="p-find">Sales swing 67% between the March low and the August peak, and the West region alone carries 30% of the 90.0M.</p>
+              <p class="p-desc">A retail sales report built to show volume, revenue and profit side by side instead of as three numbers nobody reconciles. <strong>2.48M units</strong> and $89.99M in sales come out as $33.21M of operating profit.</p>
+              <p class="p-find">Sales swing 67% between the March low ($5.7M) and the August peak ($9.5M), and the West region alone carries 30% of the $90.0M.</p>
             </div>
             <div class="p-side">
               <div class="chips">
                 <div class="chip"><b>2.48M</b><span>Units</span></div>
-                <div class="chip"><b>89.99M</b><span>Sales</span></div>
-                <div class="chip"><b>33.21M</b><span>Profit</span></div>
+                <div class="chip"><b>$89.99M</b><span>Sales</span></div>
+                <div class="chip"><b>$33.21M</b><span>Profit</span></div>
               </div>
             </div>
           </div>
@@ -236,12 +237,12 @@
             <div class="p-main">
               <div class="p-tags"><span class="tag">Power BI</span><span class="tag tag--plain">KPI reporting</span></div>
               <h3 class="p-title">Salla call-centre dashboard</h3>
-              <p class="p-desc">Handling performance for a support operation: <strong>267 daily records</strong> across 3 projects and 16 agents. Five report pages: an overview, a why-analysis that works back to the cause, and views of handled calls and of forecast against actuals, all read against the service threshold rather than in isolation.</p>
-              <p class="p-find">The forecast runs 12% to 79% above actuals in every month, so the staffing plan is over-provisioned while the handling rate holds at 98.7%.</p>
+              <p class="p-desc">Handling performance for a support operation across 3 projects and 16 agents. Five report pages: an overview, a why-analysis that works back to the cause, and views of handled calls and of forecast against actuals, all read against the service threshold rather than in isolation.</p>
+              <p class="p-find">The forecast runs 12% to 79% above actuals in every month, so the staffing plan is over-provisioned while the handling rate holds at 98.68%.</p>
             </div>
             <div class="p-side">
               <div class="chips">
-                <div class="chip"><b>98.7%</b><span>Handling</span></div>
+                <div class="chip"><b>98.68%</b><span>Handling</span></div>
                 <div class="chip"><b>92.28%</b><span>Threshold</span></div>
                 <div class="chip"><b>16</b><span>Agents</span></div>
               </div>
@@ -271,7 +272,7 @@
             </div>
             <div class="p-side">
               <div class="chips">
-                <div class="chip"><b>9,994</b><span>Records</span></div>
+                <div class="chip"><b>470.53K</b><span>Sales</span></div>
                 <div class="chip"><b>1,871</b><span>Loss-making</span></div>
                 <div class="chip"><b>12.47%</b><span>Margin</span></div>
               </div>
